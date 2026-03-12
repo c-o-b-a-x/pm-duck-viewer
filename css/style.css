@@ -1,0 +1,52 @@
+body {
+  background-color: grey;
+}
+
+#main_container {
+  margin-top: 2em;
+}
+.stat_text {
+  width: 120px;
+  font-weight: bold;
+}
+.progress {
+  width: 300px;
+}
+.info-cell {
+  width: calc(100%-150px);
+}
+#duck_info_container > div {
+  border-bottom: 1px solid black;
+  padding: 1em auto;
+}
+#ThreeDuck.waiting {
+  position: relative;
+  img,
+  .placeholder {
+    display: block;
+  }
+  img {
+    position: absolute;
+    width: 20%;
+    top: 40%;
+    left: 40%;
+  }
+  .placeholder {
+    text-align: center;
+    font-size: 2em;
+    color: white;
+  }
+  img.microwave {
+    width: 80%;
+    top: 10%;
+    left: 10%;
+  }
+}
+#ThreeDuck {
+  min-height: 400px;
+  background-color: black;
+  img,
+  .placeholder {
+    display: none;
+  }
+}
